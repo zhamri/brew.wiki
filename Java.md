@@ -3,6 +3,7 @@ Get info
 % brew search java
 % brew info java
 % brew info java11
+% brew info openjdk
 
 % brew search openjdk
 % brew search openjdk@11
