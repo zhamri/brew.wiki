@@ -1,3 +1,28 @@
+Get info
+```
+~ % brew search java
+~ % brew info java
+~ % brew info java11
+
+~ % brew search openjdk
+~ % brew search openjdk@11
+```
+
+Installation
+```
+~ % brew install openjdk@16
+~ % brew reinstall openjdk
+```
+
+
+Create a symbolic link (symlink) so that the macOS java wrapper can find it.
+```
+~ % sudo ln -sfn /usr/local/opt/openjdk/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk.jdk
+~ % sudo ln -sfn /usr/local/opt/openjdk@11/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk-11.jdk
+
+~ % ls -lsah /Library/Java/JavaVirtualMachines/
+```
+
 Update `.zshrc`
 
 ```
@@ -10,6 +35,12 @@ Check current version
 ```
 ~ % source ~/.zshrc                         
 ~ % java -version
+```
+
+Optional
+```
+~ % echo 'export PATH="/usr/local/opt/openjdk/bin:$PATH"' >> ~/.zshrc
+~ % echo 'export PATH="/usr/local/opt/openjdk@8/bin:$PATH"' >> ~/.zshrc  
 ```
 
 ## References
