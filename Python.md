@@ -10,7 +10,7 @@ $ brew unlink python@3.9
 $ brew link --force python@3.10
 ```
 
-## Info
+## Info (after the installation)
 ```
 ==> python@3.10
 Python has been installed as
