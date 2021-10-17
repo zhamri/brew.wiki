@@ -1,5 +1,16 @@
 ## Installation
+```
+$ brew info python
+$ brew install python@3.10
+```
 
+## Upgrading from Python 3.9
+```
+$ brew unlink python@3.9
+$ brew link --force python@3.10
+```
+
+## Info
 ```
 ==> python@3.10
 Python has been installed as
@@ -65,3 +76,6 @@ To restart redis after an upgrade:
 Or, if you don't want/need a background service you can just run:
   /usr/local/opt/redis/bin/redis-server /usr/local/etc/redis.conf
 ```
+
+## References
+1. https://installvirtual.com/how-to-install-python-3-10-on-mac-using-brew/
